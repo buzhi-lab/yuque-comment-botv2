@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# OpenClaw internals
+.openclaw/
+
+# State & config with sensitive data
+config/yuque-state.json
+config/yuque-auto-comment.json
+
+# Skills (not part of this project)
+skills/
+
+# Screenshots & debug files
+*.png
+*.html
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp

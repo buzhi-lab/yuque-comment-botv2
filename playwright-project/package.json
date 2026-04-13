@@ -1,0 +1,18 @@
+{
+  "name": "yuque-comment-bot",
+  "version": "1.0.0",
+  "description": "语雀自动评论机器人 - Playwright版本",
+  "main": "yuque-bot.ts",
+  "scripts": {
+    "start": "npx ts-node yuque-bot.ts",
+    "monitor": "npx ts-node yuque-monitor.ts",
+    "comment": "npx ts-node auto-comment.ts"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0"
+  }
+}
